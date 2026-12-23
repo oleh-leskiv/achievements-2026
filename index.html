@@ -10,6 +10,7 @@ h3{margin:0} ul{margin:0} p{margin:0}
 .nav{position:fixed;bottom:14px;right:18px;color:#aab;font:14px Inter,sans-serif;user-select:none}
 .nav b{cursor:pointer;padding:4px 10px;color:#dde}
 @media print{html,body{background:none;overflow:visible;height:auto}.frame{position:relative;display:block!important;left:0;top:0;transform:none!important;page-break-after:always}.nav{display:none}@page{size:1920px 1080px;margin:0}}
+@media print{.fragment{opacity:1!important;transform:none!important}}
 :root{--bg:#F5F6FA;--ink:#14161F;--body:#4A5060;--accent:#5B4BD6;--lav:#E2DEF5;--card:#FFFFFF;--line:#DADCE5}
 section{background:var(--bg);padding:128px 128px 160px;font-family:'Inter',Arial,sans-serif;color:var(--body);display:flex;flex-direction:column}
 .disc{position:absolute;left:1180px;top:-420px;width:1100px;height:1000px;border-radius:50%;background:var(--lav)}
@@ -88,15 +89,138 @@ h1,h2{font-family:'Turret Road',Georgia,sans-serif;font-weight:700;color:var(--i
 .uni .acts{margin-bottom:10px}
 .uni .acts li::marker{color:var(--accent)}
 .note{font-size:24px;color:var(--accent);font-weight:600;margin:20px 0 0 0}
+.detail h2 a{color:var(--ink);text-decoration:underline;text-decoration-color:#B9AEF5;text-decoration-thickness:4px;text-underline-offset:8px}
+.dwrap{display:flex;gap:56px;margin-top:40px;flex:1;align-items:flex-start}
+.dtext{width:560px;flex:none;display:flex;flex-direction:column;gap:22px}
+.dlead{font-size:30px;line-height:1.4;color:var(--ink);margin:0}
+.feat{list-style:none;margin:0;padding:0}
+.feat li{font-size:24px;line-height:1.35;padding:12px 0 12px 26px;position:relative;border-top:1px solid var(--line);color:var(--body)}
+.feat li:last-child{border-bottom:1px solid var(--line)}
+.feat li::before{content:'';position:absolute;left:2px;top:24px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.feat b{color:var(--ink)}
+.detail .who{font-size:24px;color:var(--accent);font-weight:600;margin:0}
+.dmedia{flex:1;display:flex;flex-direction:column;gap:10px}
+.dmedia .shot img{height:auto;max-height:660px;object-fit:contain}
+.dmedia .cap{font-size:20px;color:#6B7080;margin:0;text-align:right}
+.dwrap{margin-top:32px}
+.dmedia{flex:none;width:960px;margin-left:auto}
+#pw .dmedia .shot img{max-height:600px}
+#pw .dmedia .shot,#kb .dmedia .shot{align-self:flex-end;width:fit-content;max-width:100%;box-sizing:border-box}
+#pw .dmedia .shot img,#kb .dmedia .shot img{width:auto;max-width:100%}
+#mcp .hoodbtn{position:absolute;right:128px;top:150px;display:flex;align-items:center;gap:12px;padding:14px 28px;border-radius:999px;background:linear-gradient(135deg,#5B4BD6 0%,#7C6CF0 50%,#4FA3E0 100%);box-shadow:0 0 0 0 rgba(91,75,214,0.55);animation:hoodpulse 1.4s ease-in-out infinite alternate}
+#mcp .hoodbtn p{margin:0;font-size:26px;font-weight:700;color:#FFFFFF;letter-spacing:0.02em}
+#mcp .hoodbtn x-icon{color:#FFFFFF;width:30px;height:30px}
+#mcp .arch{position:absolute;left:128px;top:260px;width:1664px;height:680px;background:var(--bg)}
+#mcp .arch.fragment{opacity:0;transform:translateY(16px)}
+#mcp .arch.fragment.visible{opacity:1;transform:none;transition:opacity 450ms ease,transform 450ms ease}
+#mcp .ab{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 20px;display:flex;flex-direction:column;gap:6px}
+#mcp .ab{box-sizing:border-box}
+#mcp .arch{display:none}
+#mcp .ab.grp{background:#F7F8FC;border:2px dashed #C9C3EE;padding:20px 24px;gap:0}
+#mcp .ab.grp h3{margin-bottom:12px}
+#mcp .ab.grp .srow{padding:16px 0;border-top:1px solid #DDD8F5;color:var(--body)}
+#mcp .ab.grp .srow b{color:var(--ink)}
+#mcp .ab.core .srow{padding:14px 0;border-top:1px solid #CFC8F3;color:var(--body)}
+#mcp .ab.core .tag{margin-bottom:8px}
+#mcp .ab.grp p + p.tag{margin-top:10px}
+#mcp .ab.mini{padding:12px 14px;gap:4px}
+#mcp .ab.mini h3{font-size:24px}
+#mcp .ab.route{background:linear-gradient(135deg,#5B4BD6 0%,#7C6CF0 60%,#4FA3E0 100%);border:none;box-shadow:0 8px 24px rgba(91,75,214,0.35)}
+#mcp .ab.route h3,#mcp .ab.route p{color:#FFFFFF}
+#mcp .ab.route b{color:#FFFFFF}
+#mcp .ab .pill{display:inline-block;margin-left:10px;padding:2px 12px;border-radius:999px;background:#DFF5EA;color:#1E7A4C;font-size:24px;font-weight:700}
+#mcp .ab h3{margin:0;font-size:28px;font-weight:700;color:var(--ink);line-height:1.2}
+#mcp .ab p{margin:0;font-size:24px;line-height:1.3;color:var(--body)}
+#mcp .ab .tag{color:var(--accent);font-weight:600}
+#mcp .ab.core{border:3px solid var(--accent);background:#F1EEFD}
+#mcp .ab.src{background:#FFFFFF}
+#mcp .ab.ext{background:#EEF4FB;border-style:dashed}
+#mcp .alabel{position:absolute;margin:0;font-size:24px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--accent)}
+#mcp x-connector{color:#8A7FE0;border-width:3px}
+#ce .dwrap{margin-top:24px}
+#ce .dtext{gap:12px}
+#ce .dlead{font-size:28px;line-height:1.35}
+#ce .feat li{padding:7px 0 7px 26px;line-height:1.3}
+#ce .feat li::before{top:18px}
+#pw .hoodbtn{position:absolute;right:128px;top:150px;display:flex;align-items:center;gap:12px;padding:14px 28px;border-radius:999px;background:linear-gradient(135deg,#5B4BD6 0%,#7C6CF0 50%,#4FA3E0 100%);box-shadow:0 0 0 0 rgba(91,75,214,0.55);animation:hoodpulse 1.4s ease-in-out infinite alternate}
+#pw .hoodbtn p{margin:0;font-size:26px;font-weight:700;color:#FFFFFF;letter-spacing:0.02em}
+#pw .hoodbtn x-icon{color:#FFFFFF;width:30px;height:30px}
+@keyframes hoodpulse{from{box-shadow:0 0 0 0 rgba(91,75,214,0.55);transform:scale(1)}to{box-shadow:0 0 0 18px rgba(91,75,214,0);transform:scale(1.05)}}
+#pw .hood{position:absolute;left:128px;top:280px;width:600px;height:640px;background:var(--bg);display:flex;flex-direction:column;gap:10px}
+#pw .hood.fragment{opacity:0;transform:translateY(16px)}
+#pw .hood.fragment.visible{opacity:1;transform:none;transition:opacity 450ms ease,transform 450ms ease}
+#pw .hood h3{font-family:'Turret Road',Georgia,sans-serif;font-size:32px;color:var(--accent);margin:0 0 4px 0}
+#pw .hstep{display:flex;gap:14px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}
+#pw .hstep .n{flex:none;width:36px;height:36px;border-radius:50%;background:var(--accent);color:#FFFFFF;font-size:24px;font-weight:700;line-height:36px;text-align:center;margin:0}
+#pw .hstep p{margin:0;font-size:24px;line-height:1.3;color:var(--body)}
+#pw .hstep b{color:var(--ink)}
+#pw .dtext{width:820px}
+#pw .dmedia{width:auto;flex:1}
+#pw .dmedia .shot img{max-height:620px}
+#pw .dlead{font-size:32px}
+#pw .feat li{font-size:26px}
+#pw .detail .who,#pw p.who{font-size:26px}
+#pw .ctonote p{font-size:24px !important}
+#pw .hood{width:820px;height:680px;gap:12px}
+#pw .hstep{padding:10px 0}
+#pw .hstep p{font-size:26px}
+#labs .cols{margin-top:28px;align-items:stretch}
+#labs .funnel{width:500px;flex:none}
+#labs .pitches{flex:1;min-width:0;display:flex;flex-direction:column;gap:22px;border-left:2px solid var(--line);padding-left:40px}
+#labs .labname{margin:0 0 10px 0;font-size:26px;font-weight:700;color:var(--ink)}
+#labs .labname span{color:var(--accent);font-weight:600}
+#labs .clips{display:flex;gap:20px}
+#labs .clip{flex:1;min-width:0}
+#labs .clip .shot img{height:auto;aspect-ratio:800/384;object-fit:cover}
+#labs .ccap{margin:8px 0 0 0;font-size:22px;color:var(--body)}
+#labs .pitches{gap:28px;justify-content:space-between}
+#labs .funnel{display:flex;flex-direction:column;gap:20px}
+#labs .stat{padding:18px 24px}
+#labs .stat.jun{flex:1;display:flex;flex-direction:column;justify-content:center}
+#labs .stat.jun .conv{align-self:flex-start;margin:0 0 12px 0;font-size:26px;background:var(--lav);padding:6px 18px;border-radius:999px}
+#labs .stat.jun .names li{font-size:26px;margin-bottom:4px}
+#labs .labrow{display:flex;gap:32px;align-items:center}
+#labs .labrow .shot{flex:none;width:700px}
+#labs .labrow .shot img{height:auto;aspect-ratio:800/384;object-fit:cover}
+#labs .labtxt{flex:1;min-width:0}
+#labs .labtxt .labname{font-size:32px;margin:0}
+#labs .labsub{margin:4px 0 14px 0;font-size:24px;font-weight:600;color:var(--accent)}
+#labs .labproj{margin:0;padding-left:26px}
+#labs .labproj li{font-size:24px;line-height:1.35;margin:0 0 6px 0;color:var(--body)}
+#labs .labproj li::marker{color:var(--accent)}
+#academic .partners{border-left:none;padding-left:0;margin-top:28px;flex:1}
 
+/* universities collages */
+#academic .partners,#academic2 .partners{border-left:none;padding-left:0;margin-top:28px;flex:1;min-height:0}
+.ucards{flex:1;min-height:0;display:flex;gap:20px}
+.ucard{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 22px 22px;display:flex;flex-direction:column;gap:14px;flex:1;min-width:0}
+.ucards.three .ucard.kse{flex:0 0 480px}
+.ucard h3{font-size:32px;font-weight:600;color:var(--ink);margin:0 0 6px 0;line-height:1.2}
+.ucard .acts{margin:0 0 10px 0;padding-left:28px}
+.ucard .acts li{font-size:24px;line-height:1.3;color:var(--body);margin:0 0 4px 0}
+.ucard .acts li::marker{color:var(--accent)}
+.ucard .kp{font-size:24px;line-height:1.3;color:var(--accent);margin:0;padding-top:10px;border-top:1px solid var(--line)}
+.ucard .kp b{color:var(--ink)}
+.ucards.three .utext{height:290px;display:flex;flex-direction:column}
+.ucards.three .utext .kp{margin-top:auto}
+.ucards.two .utext{height:236px;display:flex;flex-direction:column}
+.ucards.two .utext .kp{margin-top:auto}
+.collage{flex:1;min-height:0;display:grid;grid-template-columns:3fr 2fr;grid-template-rows:1fr 1fr;gap:10px}
+.collage .ph{margin:0;position:relative;border-radius:14px;overflow:hidden;min-height:0}
+.collage .ph.big{grid-row:span 2}
+.collage.single{grid-template-columns:1fr;grid-template-rows:1fr}
+.collage .ph img{position:absolute;inset:0;width:100% !important;height:100% !important;max-width:none !important;max-height:none !important;object-fit:cover;display:block}
+.collage figcaption{position:absolute;left:8px;bottom:8px;right:8px;width:fit-content;max-width:calc(100% - 16px);background:rgba(20,22,31,.72);color:#fff;font-size:18px;line-height:1.25;padding:4px 10px;z-index:1;border-radius:8px}
+.soon{flex:1;border-radius:14px;background:var(--lav);display:flex;align-items:center;justify-content:center;padding:24px;text-align:center}
+.soon p{margin:0;font-family:'Turret Road',Georgia,sans-serif;font-weight:700;font-size:32px;line-height:1.25;color:var(--accent)}
 </style></head><body>
 <div class="frame"><section id="year">
-<img class="logo" src="itjim-logo.png" alt="It-Jim logo">
+<img class="logo" src="img/935ae2b21d9c4bce4c46b5425cf56506.png" alt="It-Jim logo">
 <p class="eyebrow">L&amp;D / Academic Partnerships · 2026</p>
 <h1>2026: a year of AI transformation</h1>
 <p class="lead">We built AI tools, aligned R&amp;D labs with Delivery and finance data, set up call transcripts, launched the company's Claude skills library and shipped People MCP V1.</p>
 <div class="row">
-<div class="card"><p class="num">01</p><h3>New AI tools</h3><p>4 tools built for Leadership, Delivery and R&amp;D teams:</p><ul class="tl"><li><a target="_blank" href="https://trainee-calc.oleh-leskiv-7ca.workers.dev/">Trainee Calculator and AI Predictor</a></li><li><a target="_blank" href="https://edgepose-lab.streamlit.app">Candidate Explorer</a></li><li><a target="_blank" href="https://github.com/oleh-leskiv/partner-whisperer">Partner Whisperer</a></li><li><a target="_blank" href="https://app.notion.com/p/2aadfb0fa64a80ba9b1df4d93df7cbeb">Knowledge Base skill</a></li></ul></div>
+<div class="card"><p class="num">01</p><h3>New AI tools</h3><p>4 tools built for Leadership, Delivery and R&amp;D teams:</p><ul class="tl"><li><a href="https://trainee-calc.oleh-leskiv-7ca.workers.dev/">Trainee Calculator and AI Predictor</a></li><li><a href="https://edgepose-lab.streamlit.app">Candidate Explorer</a></li><li><a href="https://github.com/oleh-leskiv/partner-whisperer">Partner Whisperer</a></li><li><a href="https://app.notion.com/p/2aadfb0fa64a80ba9b1df4d93df7cbeb">Knowledge Base skill</a></li></ul></div>
 <div class="card"><p class="num">02</p><h3>Data-Driven Decisions</h3><div class="split"><p class="lbl">Call transcripts</p><p>Key calls transcribed and digested in Notion under one agreed process</p></div><div class="split"><p class="lbl">Trainee forecasts</p><p>Every J1 offer comes with a payback and utilization forecast</p></div></div>
 <div class="card"><p class="num">03</p><h3>Claude Skills Library</h3><div class="split"><p class="lbl">Process &amp; manual</p><p>Designed the company skills process and a manual for using and sharing skills</p></div><div class="split"><p class="lbl">Self-check skill</p><p>Built a skill that checks skills before publishing (7 plugins, 10 skills: L&amp;D, eng., sales).</p></div></div>
 <div class="card"><p class="num">04</p><h3>People MCP V1</h3><div class="split"><p class="lbl">One connector</p><p>Answers people questions in Claude: levels, PDPs, skills, labs, trainees</p></div><div class="split"><p class="lbl">Sources and access</p><p>PeopleForce, skill matrix, trainee calculator, Candidate Explorer; 3 access levels</p></div></div>
@@ -109,42 +233,160 @@ h1,h2{font-family:'Turret Road',Georgia,sans-serif;font-weight:700;color:var(--i
 <p class="eyebrow">Tools</p>
 <h2>Tools built and who they are for</h2>
 <div class="grid">
-<div class="card"><p class="num">01</p><h3><a target="_blank" href="https://trainee-calc.oleh-leskiv-7ca.workers.dev/">Trainee Calculator and AI Predictor</a></h3><div class="shot"><img src="calc2.webp" alt="Trainee calculator: archive of the R&amp;D CV Lab scrolls by (mentor hours, trainees, AI forecasts), then the AI Forecast tab with the payback forecast"></div><p>AI forecast of payback and utilization impact, offer verdict, archive of past labs; synced with the CFO data</p><p class="who">Built for: CEO, Delivery, Head of R&amp;D</p></div>
-<div class="card"><p class="num">02</p><h3><a target="_blank" href="https://edgepose-lab.streamlit.app">Candidate Explorer</a></h3><div class="shot"><img src="ce.webp" alt="Candidate Explorer: EdgePose Lab overview with applicant stats and map of Ukraine"></div><p>All lab applicants in one place: scores, votes, interview write-ups, map by university and region</p><p class="who">Built for: Head of R&amp;D, mentors</p></div>
-<div class="card"><p class="num">03</p><h3><a target="_blank" href="https://github.com/oleh-leskiv/partner-whisperer">Partner<br>Whisperer</a></h3><div class="shot"><img src="pw2.webp" alt="Partner Whisperer next to a live Google Meet call: hint cards Ask, Say and Clarify appear while Oleh talks with the partner" style="object-fit:contain"></div><p>Live call assistant: suggests questions, saves transcript and digest to Notion</p><p class="who">Built for: Partnerships and sales calls</p></div>
-<div class="card"><p class="num">04</p><h3><a target="_blank" href="https://app.notion.com/p/2aadfb0fa64a80ba9b1df4d93df7cbeb">Knowledge Base skill</a></h3><div class="shot"><img src="kb.webp" alt="Knowledge Base page in Notion: Camera calibration and pose estimation, materials by level"></div><p>Turns reports and retros into skill-matrix Knowledge Base pages; plus a FigJam retro → Notion plugin</p><p class="who">Built for: engineers, tech leads</p></div>
+<div class="card"><p class="num">01</p><h3><a href="https://trainee-calc.oleh-leskiv-7ca.workers.dev/">Trainee Calculator and AI Predictor</a></h3><div class="shot"><img src="img/2bd1771ca73e534e089eacb1eafbc463.webp" alt="Trainee calculator: archive of the R&amp;D CV Lab scrolls by (mentor hours, trainees, AI forecasts), then the AI Forecast tab with the payback forecast"></div><p>AI forecast of payback and utilization impact, offer verdict, archive of past labs; synced with the CFO data</p><p class="who">Built for: CEO, Delivery, Head of R&amp;D</p></div>
+<div class="card"><p class="num">02</p><h3><a href="https://edgepose-lab.streamlit.app">Candidate Explorer</a></h3><div class="shot"><img src="img/0e99474068c61afcefbbf2ab281fa15c.webp" alt="Candidate Explorer: EdgePose Lab overview with applicant stats and map of Ukraine"></div><p>All lab applicants in one place: scores, votes, interview write-ups, map by university and region</p><p class="who">Built for: Head of R&amp;D, mentors</p></div>
+<div class="card"><p class="num">03</p><h3><a href="https://github.com/oleh-leskiv/partner-whisperer">Partner<br>Whisperer</a></h3><div class="shot"><img src="img/6c6f3e3aeb2dac54e952a570a2e06abb.webp" alt="Partner Whisperer next to a live Google Meet call: hint cards Ask, Say and Clarify appear while Oleh talks with the partner" style="object-fit:contain"></div><p>Live call assistant: suggests questions, saves transcript and digest to Notion</p><p class="who">Built for: Partnerships and sales calls</p></div>
+<div class="card"><p class="num">04</p><h3><a href="https://app.notion.com/p/2aadfb0fa64a80ba9b1df4d93df7cbeb">Knowledge Base skill</a></h3><div class="shot"><img src="img/aca85cd868d12c82a705239c56155789.webp" alt="Knowledge Base page in Notion: Camera calibration and pose estimation, materials by level"></div><p>Turns reports and retros into skill-matrix Knowledge Base pages; plus a FigJam retro → Notion plugin</p><p class="who">Built for: engineers, tech leads</p></div>
 </div>
 <div class="foot"><p>it-jim.com</p><p>2026</p></div>
 
 </section>
 </div>
-<div class="frame"><section id="academic">
-<h2>Academic network as a talent source</h2>
+<div class="frame"><section id="calc" class="detail">
+<p class="eyebrow">Tools · 01</p>
+<h2><a href="https://trainee-calc.oleh-leskiv-7ca.workers.dev/">Trainee Calculator and AI Predictor</a></h2>
+<div class="dwrap">
+<div class="dtext">
+<p class="dlead">Turns every lab decision into numbers: what a lab costs, when a trainee pays back, and whether to make an offer.</p>
+<ul class="feat"><li><b>Lab costs:</b> mentor hours and lab budget per trainee</li><li><b>AI Forecast:</b> payback and utilization impact for each trainee</li><li><b>Offer verdict</b> with reasons, part of every J1 offer</li><li><b>Lab archive</b>, synced with CFO and Delivery data</li></ul>
+<p class="who">Built for: CEO, Delivery, Head of R&amp;D</p>
+</div>
+<div class="dmedia"><div class="shot"><img src="img/7efab7bf1ff26ab9a7834c0b3b4e6137.webp" alt="Trainee calculator: team capacity by engineer, monthly mentor hours of the last CV Lab, the AI Forecast tab and the lab archive with trainee forecasts (amounts, hours, utilization, payback and notes blurred)"></div><p class="cap">Figures and trainee notes hidden for this presentation</p></div>
+</div>
+<div class="foot"><p>it-jim.com</p><p>2026</p></div>
+</section>
+</div>
+<div class="frame"><section id="ce" class="detail">
+<p class="eyebrow">Tools · 02</p>
+<h2><a href="https://edgepose-lab.streamlit.app">Candidate Explorer</a></h2>
+<div class="dwrap">
+<div class="dtext">
+<p class="dlead">The whole candidate cycle in one tool: from the application form to enrolment in the lab.</p>
+<ul class="feat"><li><b>All labs:</b> EdgePose and Audio (273 applicants) plus those who applied to both; 2027 labs plug in as is, live from the form</li><li><b>Map, filters, profiles:</b> university, skills, CV, recording, interviewer votes</li><li><b>Compare:</b> skill radar for two or more candidates</li><li><b>Access:</b> @it-jim.com only; scores and comments by Head of R&amp;D Lab, interviewers and Head of Academic Partnerships</li></ul>
+<p style="margin:0;font-size:24px;color:var(--body)">Built by <b style="color:var(--ink)">Sofiia Kuzmenko</b>; deployed and extended by <b style="color:var(--ink)">Oleh Leskiv</b></p>
+</div>
+<div class="dmedia"><div class="shot"><img src="img/eb3f70ec96441ee1289f43b2a808bf0e.webp" alt="Candidate Explorer: applicant map, Lviv Oblast and Lviv Polytechnic with interviewed and hired candidates, filter pool, a candidate profile and a skill comparison radar"></div><p class="cap">Applicant names, contacts and mentor notes hidden for this presentation</p></div>
+</div>
+<div class="foot"><p>it-jim.com</p><p>2026</p></div>
+</section>
+</div>
+<div class="frame"><section id="pw" class="detail">
+<p class="eyebrow">Tools · 03</p>
+<h2><a href="https://github.com/oleh-leskiv/partner-whisperer">Partner Whisperer</a></h2>
+<div class="dwrap">
+<div class="dtext">
+<p class="dlead">A live assistant for partner and client calls: it listens and suggests the next move.</p>
+<ul class="feat"><li><b>4 modes:</b> Partner, Lab, Other, Pre-sale</li><li><b>Ask, Say, Clarify</b> hint cards during the call</li><li><b>Knows It-Jim</b> services and cases to offer</li><li><b>Transcript and digest</b> saved to Notion after the call</li></ul>
+<p class="who">Built for: Partnerships, sales, CEO/CTO</p>
+<div class="ctonote" style="background:var(--lav);border-radius:16px;padding:16px 20px"><p style="margin:0 0 4px 0;font-size:22px;font-weight:700;color:var(--accent)">Tested by the CTO</p><p style="margin:0;font-size:22px;line-height:1.35;color:var(--ink)">Oleg Ponomaryov added a <b>pre-sale mode</b> on the 22-point SCOPE call sheet with a scored debrief, and a <b>scrollable hint feed</b>. Merged.</p></div>
+</div>
+<div class="dmedia"><div class="shot"><img src="img/06378a323f42b5e778db7e91c9c0a29c.webp" alt="Partner Whisperer during a live call with KSE: hint cards with suggested questions update as the call goes on"></div><p class="cap">Moments from a live call with KSE, 4× speed</p></div>
+</div>
+<div class="hoodbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:30px;height:30px;color:#fff"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><p>How it works · click</p></div>
+<div class="hood fragment">
+<h3>Under the hood</h3>
+<div class="hstep"><p class="n">1</p><p><b>Audio:</b> your mic plus the call sound (macOS ScreenCaptureKit), recorded on the Mac</p></div>
+<div class="hstep"><p class="n">2</p><p><b>Whisper</b> large-v3-turbo transcribes locally, in 10-second chunks, with speakers labelled</p></div>
+<div class="hstep"><p class="n">3</p><p><b>Live enhance:</b> Claude Opus with the It-Jim skill fixes names and terms and writes the hint cards</p></div>
+<div class="hstep"><p class="n">4</p><p><b>Final clean:</b> after the call, Opus cleans the full transcript in 80-line chunks</p></div>
+<div class="hstep"><p class="n">5</p><p><b>Digest:</b> Opus writes it in the chosen mode's format (pre-sale: SCOPE score out of 44)</p></div>
+<div class="hstep"><p class="n">6</p><p><b>Auto-save to Notion:</b> a row in AI-centric Transcripts with the digest and clean transcript; partner profile updated</p></div>
+</div>
+<div class="foot"><p>it-jim.com</p><p>2026</p></div>
+</section>
+</div>
+<div class="frame"><section id="kb" class="detail">
+<p class="eyebrow">Tools · 04</p>
+<h2><a href="https://app.notion.com/p/2aadfb0fa64a80ba9b1df4d93df7cbeb">Knowledge Base skill</a></h2>
+<div class="dwrap">
+<div class="dtext">
+<p class="dlead">Turns engineers' reports, papers and retros into Knowledge Base pages linked to the skill matrix.</p>
+<ul class="feat"><li><b>Selects</b> only what still holds beyond one project</li><li><b>Maps materials</b> to J1–S2 via the AI portraits</li><li><b>Separates</b> KB content from Policies Bank rules and drafts policy suggestions for tech leads</li><li><b>Publishes</b> to Notion after the KB owner approves</li><li><b>FigJam plugin:</b> retro insights → skill gaps → KB actions</li></ul>
+<p class="who">Built for: Engineers, tech leads, mentors</p>
+</div>
+<div class="dmedia"><div class="shot"><img style="max-height:600px" src="img/db9a43f1871a1ebb08323460880c380b.webp" alt="Knowledge Base pages built from Roman Mutel's 3D Gaussian Splatting materials, then the FigJam plugin turning a retro board into a Notion summary"></div><p class="cap">Roman Mutel's 3DGS materials as KB pages (validated by Head of R&amp;D Lab), then retro → Notion plugin</p></div>
+</div>
+<div class="foot"><p>it-jim.com</p><p>2026</p></div>
+</section>
+</div>
+<div class="frame"><section id="mcp" class="detail">
+<p class="eyebrow">Tools · 05</p>
+<h2>People MCP V1</h2>
+<div class="dwrap">
+<div class="dtext">
+<p class="dlead">One Claude connector that answers people questions from company data, right in the chat.</p>
+<ul class="feat"><li><b>Sources:</b> PeopleForce, skill matrix, trainee calculator, Candidate Explorer; hands off to Delivery, Growth, Slack and Notion connectors</li><li><b>Access map, 3 levels:</b> sensitive data only for those who need it</li><li><b>Routing map:</b> each question goes to the right source first; tested on a catalog of 52 real question types</li><li><b>Org plugin</b> in Claude: skill + connector</li></ul>
+<p class="who">Built for: Leadership, tech leads, everyone at It-Jim</p>
+</div>
+<div class="dmedia"><div class="shot"><img src="img/4260fc5c123aac84148be399cf8b9cb2.webp" alt="Claude answers five questions with People MCP: R&amp;D labs and mentors, applicant universities, junior-to-middle skills, recent joiners, lab formats"></div><p class="cap">Real questions, answered in Claude</p></div>
+</div>
+<div class="hoodbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:30px;height:30px;color:#fff"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><p>How it works · click</p></div>
+<div class="arch fragment">
+<p class="alabel" style="left:0;top:0">Who asks</p>
+<p class="alabel" style="left:450px;top:0">People MCP server</p>
+<p class="alabel" style="left:1110px;top:0">Where answers come from</p>
+<div class="ab" style="left:0;top:50px;width:380px;height:240px"><h3>Claude chat</h3><p>Plugin «Itjim people»: skill + connector</p><p class="tag">Sign-in with @it-jim.com</p></div>
+<div class="ab" style="left:0;top:310px;width:380px;height:118px"><h3>Delivery tool<span class="pill">ready</span></h3><p>via REST API, token-protected</p></div>
+<div class="ab core" style="left:450px;top:50px;width:610px;height:378px"><h3>People MCP server</h3><p class="tag">Cloudflare Worker</p><p class="srow">One function per source, plus a guide and org notes</p><p class="srow">Skill matrix, calculator and Candidate Explorer read live</p><p class="srow">PeopleForce export refreshed regularly</p></div>
+<div class="ab grp" style="left:1110px;top:50px;width:554px;height:378px"><h3>Company data</h3><p class="srow"><b>PeopleForce</b> · levels, PDPs, history</p><p class="srow"><b>Skill matrix</b> · scores, level portraits</p><p class="srow"><b>Trainee calculator</b> · labs, mentor hours</p><p class="srow"><b>Candidate Explorer</b> · applicants</p></div>
+<div class="ab core" style="left:0;top:460px;width:380px;height:220px"><h3>Access map</h3><p>3 levels by role: sensitive fields only for those who need them</p></div>
+<div class="ab route" style="left:450px;top:460px;width:610px;height:220px"><h3>Routing map</h3><p>Every question type has its first source, then the next. E.g. mentor hours → trainee calculator; utilization → Delivery MCP</p><p><b>Tested on 52 real question types</b></p></div>
+<div class="ab grp" style="left:1110px;top:460px;width:554px;height:220px"><h3>Other connectors</h3><p>Delivery MCP <i>(in progress)</i> · Growth MCP · Slack · Notion</p><p class="tag">Claude calls them next, per the routing map</p></div>
+<x-connector x1="380" y1="170" x2="450" y2="170" head="both"></x-connector>
+<x-connector x1="450" y1="369" x2="380" y2="369" head="end"></x-connector>
+<x-connector x1="1060" y1="240" x2="1110" y2="240" head="end"></x-connector>
+<x-connector x1="1060" y1="570" x2="1110" y2="570" head="end"></x-connector>
+<x-connector x1="755" y1="428" x2="755" y2="460" head="none"></x-connector>
+<x-connector x1="380" y1="570" x2="450" y2="570" head="none"></x-connector>
+</div>
+<div class="foot"><p>it-jim.com</p><p>2026</p></div>
+</section>
+</div>
+<div class="frame"><section id="labs">
+<h2>R&amp;D Labs: from applicants to juniors</h2>
 <div class="cols">
 <div class="funnel">
-<p class="part">R&amp;D Labs</p>
 <div class="statrow">
 <div class="stat"><p class="big">273</p><p>applications to 2 R&amp;D labs</p></div>
 <div class="stat"><p class="big">5</p><p>trainees selected</p></div>
 </div>
-<div class="stat"><div class="bigrow"><p class="big">4 + 1</p><p class="conv">100% conversion</p></div><p>juniors from the labs:</p><ul data-gap="2" style="flex:0 0 auto; margin:6px 0 2px 0; padding:0; font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; list-style-type:none" class="names">
-          <li>Mariia Dodonova</li>
-          <li>Demian Chumachenko</li>
-          <li>Oleh Sokal</li>
-          <li>Oleksii Verbytskyi</li>
-          <li>Viktoriia Dyrda</li>
-        </ul></div>
-<div class="stat"><p class="kp"><b>Key mentors:</b> Sofiia Kuzmenko, Yurii Chyrka, Oleksandr Rechynskyi, Dmytro Sharapov, Danylo Krasii</p><p class="thanks">💜 Thank you for mentoring!</p></div>
+<div class="stat jun"><p class="kp"><b>Juniors from the labs:</b></p><ul class="names"><li>Mariia Dodonova</li><li>Demian Chumachenko</li><li>Oleh Sokal</li><li>Oleksii Verbytskyi</li></ul></div>
+<div class="stat"><p class="kp"><b>Key mentors:</b></p><ul class="names"><li>Sofiia Kuzmenko</li><li>Yurii Chyrka</li><li>Oleksandr Rechynskyi</li><li>Dmytro Sharapov</li><li>Danylo Krasii</li></ul><p class="thanks">💜 Thank you for mentoring!</p></div>
 </div>
+<div class="pitches">
+<div class="labrow"><div class="shot"><img src="img/3329951a47db648df01f85f993757999.webp" alt="EdgePose Lab final pitches: golfer and club in 3D, football players tracking and re-identification"></div><div class="labtxt"><p class="labname">EdgePose Lab</p><p class="labsub">Final pitches</p><ul class="labproj"><li>Single-frame Human–Object Topology in 3D</li><li>Temporal Refinement and Edge Kinematics in 3D</li><li>Football players tracking and re-identification</li></ul></div></div>
+<div class="labrow"><div class="shot"><img src="img/6ce2f00e866122db82d362b4849c3c5a.webp" alt="Music Lab final presentations: vocal conversion and music plagiarism detection"></div><div class="labtxt"><p class="labname">Music Lab</p><p class="labsub">Final presentations</p><ul class="labproj"><li>Vocal Conversion</li><li>Plagiarism Detector</li></ul></div></div>
+</div>
+</div>
+<div class="foot"><p>it-jim.com</p><p>2026</p></div>
+</section>
+</div>
+<div class="frame"><section id="academic">
+<h2>Academic network</h2>
 <div class="partners">
-<p class="part">Universities</p>
-<div class="unis">
-<div class="uni"><h3>KPI</h3><ul class="acts"><li>Memorandum signed</li><li>2 It-Jim scholarships</li><li>Updated CV course</li><li>Online guest lectures: <i>3D GenAI</i>, <i>SLAM</i></li></ul><p class="kp"><span style="color:#14161f"><b>Key persons:</b></span>&nbsp;<br>Sofiia Kuzmenko</p></div>
-<div class="uni"><h3>Lviv Polytechnic</h3><ul class="acts"><li>GenAI course</li><li>Scholarships</li><li>SPECTRON 2026 hackathon with Data Science Club</li></ul><p class="kp"><span style="color:#14161f"><b>Key persons:</b></span>&nbsp;<br>Yurii Chyrka, Olesia Omelchuk, Danylo Krasii</p></div>
-<div class="uni"><h3>KSE</h3><ul class="acts"><li>Cooperation started with the BSc AI program (December)</li><li>Guest lectures, review of CV syllabi</li></ul><p class="kp"><span style="color:#14161f"><b>Key persons:</b></span>&nbsp;<br>Sofiia Kuzmenko</p></div>
-<div class="uni"><h3>UCU</h3><ul class="acts"><li>Mentoring of student course projects</li><li>Guest lecture: <i>Conditional Music Generation for Video</i></li></ul><p class="kp"><span style="color:#14161f"><b>Key persons:</b></span>&nbsp;<br>Olesia Omelchuk</p></div>
-<div class="uni"><h3>International</h3><ul class="acts"><li>Seminar at MTG Barcelona: <i>Music Plagiarism Detection</i></li><li>Contacts with NYU, TU München</li></ul><p class="kp"><span style="color:#14161f"><b>Key persons:</b></span>&nbsp;<br>Olesia Omelchuk, Yurii Gapon</p></div>
+<p class="part">Universities · Lviv</p>
+<div class="ucards two">
+<div class="ucard"><div class="utext"><h3>Lviv Polytechnic</h3><ul class="acts"><li>GenAI course, final project defense at Sigma Software (14 May)</li><li>Scholarships</li><li>SPECTRON 2026 hackathon with Data Science Club (19–20 Nov)</li></ul><p class="kp"><span style="color:#14161f"><b>Key persons:</b></span>&nbsp;<br>Yurii Chyrka, Olesia Omelchuk, Danylo Krasii</p></div>
+<div class="collage"><figure class="ph big"><img src="img/7a7809fe44917c1328b3899dc67f1591.jpg" alt="GenAI course defense, Sigma Software"></figure><figure class="ph "><img src="img/8f373995ac59170c1ba9ffd94c164a41.jpg" alt="It-Jim team at Sigma Software" style="object-position:50% 45%"></figure><figure class="ph "><img src="img/60d4ed631df8d258d55d08b8330c92e7.jpg" alt="Degree vs GitHub panel"></figure></div></div>
+<div class="ucard"><div class="utext"><h3>UCU</h3><ul class="acts"><li>Mentoring of student course projects</li><li>Guest lecture: <i>Conditional Music Generation for Video</i> (4 March)</li></ul><p class="kp"><span style="color:#14161f"><b>Key persons:</b></span>&nbsp;<br>Olesia Omelchuk</p></div>
+<div class="collage"><figure class="ph big"><img src="img/48bf15beffee8455ecab3c24f7f657d0.jpg" alt="Guest lecture at UCU"></figure><figure class="ph "><img src="img/7a4280dd73715e2b31ec22630c9caa66.jpg" alt="Student projects"></figure><figure class="ph "><img src="img/17d1b3ec6e364e0c5d06c1ffed5e862f.jpg" alt="Olesia Omelchuk, speaker"></figure></div></div>
 </div>
+</div>
+<div class="foot"><p>it-jim.com</p><p>2026</p></div>
+
+</section>
+</div>
+<div class="frame"><section id="academic2">
+<h2>Academic network</h2>
+<div class="partners">
+<p class="part">Universities · Kyiv &amp; International</p>
+<div class="ucards three">
+<div class="ucard"><div class="utext"><h3>KPI</h3><ul class="acts"><li>Memorandum signed</li><li>2 It-Jim scholarships</li><li>Updated CV course</li><li>Online guest lectures: <i>3D GenAI</i>, <i>SLAM</i></li></ul><p class="kp"><span style="color:#14161f"><b>Key persons:</b></span>&nbsp;<br>Sofiia Kuzmenko</p></div>
+<div class="collage"><figure class="ph big"><img src="img/0a9d43c680948d63a621c773198815ac.jpg" alt="It-Jim scholarship handover"></figure><figure class="ph "><img src="img/141cad66c5cc2970e7cd210a284cec75.jpg" alt="Sponsor"></figure><figure class="ph "><img src="img/4fb6e93e2e7eda262b18f4bb4d74fef5.jpg" alt="KPI thanks"></figure></div></div>
+<div class="ucard"><div class="utext"><h3>International</h3><ul class="acts"><li>Seminar at MTG Barcelona: <i>Music Plagiarism Detection</i></li><li>Contacts with NYU, TU München</li></ul><p class="kp"><span style="color:#14161f"><b>Key persons:</b></span>&nbsp;<br>Olesia Omelchuk, Yurii Gapon</p></div>
+<div class="collage"><figure class="ph big"><img src="img/324fb7cf9fffb97092697b5846509bfd.jpg" alt="MTG seminar, Barcelona"></figure><figure class="ph "><img src="img/c0a43f766d3136f83e977e9da044d659.jpg" alt="Seminar at UPF"></figure><figure class="ph "><img src="img/0a47e476f84046f1c8abaa4dd3541116.jpg" alt="MTG seminar announcement" style="object-position:left top"></figure></div></div>
+<div class="ucard kse"><div class="utext"><h3>KSE</h3><ul class="acts"><li>Cooperation started with the BSc AI program (December)</li><li>Review of CV syllabi, guest lectures in 2027</li><li>Review of the audio syllabus</li></ul><p class="kp"><span style="color:#14161f"><b>Key persons:</b></span>&nbsp;<br>Sofiia Kuzmenko</p></div>
+<div class="collage single"><figure class="ph"><img src="img/4171e32a9db49acabd9eec721661b6a0.jpg" alt="Call with KSE AI program, 23 December"></figure></div></div>
 </div>
 </div>
 <div class="foot"><p>it-jim.com</p><p>2026</p></div>
@@ -155,7 +397,10 @@ h1,h2{font-family:'Turret Road',Georgia,sans-serif;font-weight:700;color:var(--i
 <script>
 const F=[...document.querySelectorAll('.frame')];let i=0;
 function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080);F.forEach(f=>f.style.transform=`translate(-50%,-50%) scale(${s})`)}
-function go(k){i=Math.max(0,Math.min(F.length-1,k));F.forEach((f,j)=>f.classList.toggle('on',j==i));n.textContent=` ${i+1} / ${F.length} `}
-addEventListener('resize',fit);addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))go(i+1);if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);if(e.key=='f')document.documentElement.requestFullscreen()});
-p.onclick=()=>go(i-1);x.onclick=()=>go(i+1);fit();go(0);
+function go(k){i=Math.max(0,Math.min(F.length-1,k));F.forEach((f,j)=>f.classList.toggle('on',j==i));F[i].querySelectorAll('.fragment').forEach(e=>e.classList.remove('visible'));n.textContent=` ${i+1} / ${F.length} `}
+function next(){const h=[...F[i].querySelectorAll('.fragment:not(.visible)')];if(h.length){h[0].classList.add('visible');return}go(i+1)}
+function prev(){const v=[...F[i].querySelectorAll('.fragment.visible')];if(v.length){v[v.length-1].classList.remove('visible');return}go(i-1)}
+addEventListener('resize',fit);addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))next();if(['ArrowLeft','PageUp'].includes(e.key))prev();if(e.key=='f')document.documentElement.requestFullscreen()});
+document.addEventListener('click',e=>{if(e.target.closest('.nav')||e.target.closest('a'))return;next()});
+p.onclick=prev;x.onclick=next;fit();go(0);
 </script></body></html>
