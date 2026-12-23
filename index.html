@@ -115,7 +115,7 @@ h1,h2{font-family:'Turret Road',Georgia,sans-serif;font-weight:700;color:var(--i
 #mcp .arch.fragment.visible{opacity:1;transform:none;transition:opacity 450ms ease,transform 450ms ease}
 #mcp .ab{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 20px;display:flex;flex-direction:column;gap:6px}
 #mcp .ab{box-sizing:border-box}
-#mcp .arch{display:none}
+
 #mcp .ab.grp{background:#F7F8FC;border:2px dashed #C9C3EE;padding:20px 24px;gap:0}
 #mcp .ab.grp h3{margin-bottom:12px}
 #mcp .ab.grp .srow{padding:16px 0;border-top:1px solid #DDD8F5;color:var(--body)}
@@ -213,7 +213,8 @@ h1,h2{font-family:'Turret Road',Georgia,sans-serif;font-weight:700;color:var(--i
 .collage figcaption{position:absolute;left:8px;bottom:8px;right:8px;width:fit-content;max-width:calc(100% - 16px);background:rgba(20,22,31,.72);color:#fff;font-size:18px;line-height:1.25;padding:4px 10px;z-index:1;border-radius:8px}
 .soon{flex:1;border-radius:14px;background:var(--lav);display:flex;align-items:center;justify-content:center;padding:24px;text-align:center}
 .soon p{margin:0;font-family:'Turret Road',Georgia,sans-serif;font-weight:700;font-size:32px;line-height:1.25;color:var(--accent)}
-</style></head><body>
+
+.hoodbtn{cursor:pointer;z-index:5}</style></head><body>
 <div class="frame"><section id="year">
 <img class="logo" src="img/935ae2b21d9c4bce4c46b5425cf56506.png" alt="It-Jim logo">
 <p class="eyebrow">L&amp;D / Academic Partnerships · 2026</p>
@@ -398,9 +399,10 @@ h1,h2{font-family:'Turret Road',Georgia,sans-serif;font-weight:700;color:var(--i
 const F=[...document.querySelectorAll('.frame')];let i=0;
 function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080);F.forEach(f=>f.style.transform=`translate(-50%,-50%) scale(${s})`)}
 function go(k){i=Math.max(0,Math.min(F.length-1,k));F.forEach((f,j)=>f.classList.toggle('on',j==i));F[i].querySelectorAll('.fragment').forEach(e=>e.classList.remove('visible'));n.textContent=` ${i+1} / ${F.length} `}
-function next(){const h=[...F[i].querySelectorAll('.fragment:not(.visible)')];if(h.length){h[0].classList.add('visible');return}go(i+1)}
-function prev(){const v=[...F[i].querySelectorAll('.fragment.visible')];if(v.length){v[v.length-1].classList.remove('visible');return}go(i-1)}
+function next(){go(i+1)}
+function prev(){go(i-1)}
+function hood(){F[i].querySelectorAll('.fragment').forEach(e=>e.classList.toggle('visible'))}
 addEventListener('resize',fit);addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))next();if(['ArrowLeft','PageUp'].includes(e.key))prev();if(e.key=='f')document.documentElement.requestFullscreen()});
-document.addEventListener('click',e=>{if(e.target.closest('.nav')||e.target.closest('a'))return;next()});
+document.addEventListener('click',e=>{if(e.target.closest('.hoodbtn')){hood();return}if(e.target.closest('.nav')||e.target.closest('a'))return;next()});
 p.onclick=prev;x.onclick=next;fit();go(0);
 </script></body></html>
